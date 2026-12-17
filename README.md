@@ -39,7 +39,7 @@ Einrichten in Netlify (einmalig):
 2. **Forms → Form notifications → Add notification → Email** an info@mountainbikeluzern.ch (für beide Formulare).
 3. Testen: jedes Formular einmal auf der Netlify-Testadresse absenden und prüfen, ob die E-Mail ankommt.
 
-Der Gratis-Tarif von Netlify erlaubt 100 Formular-Einsendungen pro Monat.
+Formular-Einsendungen sind bei Netlify gratis. Jede Veröffentlichung auf der Live-Website (Production Deploy) braucht aber Credits vom Monatskontingent: Änderungen darum lieber sammeln und gemeinsam veröffentlichen. Vorschauen (Deploy Previews) sind gratis.
 
 ## Spenden
 
