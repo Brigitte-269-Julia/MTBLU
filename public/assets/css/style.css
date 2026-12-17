@@ -1,0 +1,61 @@
+@font-face{font-family:Barlow;font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/barlow-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Barlow;font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/barlow-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Barlow;font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/barlow-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Barlow;font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/barlow-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Barlow;font-style:normal;font-weight:800;font-display:swap;src:url(/assets/fonts/barlow-latin-800-normal.woff2) format('woff2')}
+body{margin:0;background:#EFEBE3}
+html{scroll-padding-top:130px}
+a{color:#1D1D1B}a:hover{color:#4D5F66}
+h1,h2,h3{font-family:Barlow,system-ui,sans-serif;text-transform:uppercase;font-weight:800;letter-spacing:-.005em}
+input,select,textarea,button{font:inherit}
+.shop-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.shop-wide{grid-column:span 2}
+@media (max-width:720px){.shop-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.shop-wide{grid-column:1 / -1}}
+.torn{clip-path:polygon(0 22px,5% 8px,11% 18px,17% 4px,24% 16px,31% 6px,39% 20px,47% 8px,55% 17px,62% 3px,70% 19px,78% 7px,86% 16px,93% 4px,100% 14px,100% 100%,0 100%)}
+.btn{transition:transform .15s ease,box-shadow .15s ease,background-color .15s ease,color .15s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(29,29,27,.25)}
+.btn:active{transform:translateY(0);box-shadow:none}
+.btn-sand:hover{background:#D0C4AC !important;color:#1D1D1B !important}
+.btn-dark:hover{background:#4D5F66 !important;color:#FFFFFF !important}
+.btn-ghost-light:hover{background:#FFFFFF !important;color:#1D1D1B !important}
+.btn-ghost-dark:hover{background:#1D1D1B !important;color:#FFFFFF !important}
+.chip-off{transition:border-color .15s ease}.chip-off:hover{border-color:#1D1D1B !important}
+a:focus-visible,button:focus-visible{outline:3px solid #7F9FAA;outline-offset:2px}
+.nav-link{position:relative;padding:6px 0;transition:color .15s ease}
+.nav-link::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:#B7A991;transform:scaleX(0);transform-origin:left;transition:transform .2s ease}
+.nav-link:hover{color:#B7A991 !important}
+.nav-link:hover::after,.nav-link.is-active::after{transform:scaleX(1)}
+.logo-tile{transition:transform .15s ease,box-shadow .15s ease}
+.logo-tile:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(29,29,27,.3)}
+.mnav{display:none}
+.mnav summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:10px 14px;border:2px solid #FFFFFF;border-radius:4px;font-weight:700;text-transform:uppercase;font-size:15px;min-height:44px;box-sizing:border-box;color:#FFFFFF}
+.mnav summary::-webkit-details-marker{display:none}
+.mnav-panel{position:absolute;left:0;right:0;top:100%;background:#1D1D1B;padding:4px 20px 24px;display:flex;flex-direction:column;box-shadow:0 14px 24px rgba(0,0,0,.35)}
+.mnav-panel a{color:#FFFFFF;text-decoration:none;font-weight:600;text-transform:uppercase;padding:14px 0;border-bottom:1px solid #454349;font-size:17px}
+.mnav-panel a.is-active{color:#B7A991}
+.mnav-panel a.mnav-cta{margin-top:18px;border:0;background:#B7A991;color:#1D1D1B;text-align:center;border-radius:4px;padding:14px}
+@media (max-width:960px){nav[aria-label="Hauptnavigation"]{display:none !important}.mnav{display:block}.brand img{width:56px !important;height:56px !important}.brand span{font-size:17px !important}html{scroll-padding-top:96px}}
+@media (max-width:700px){h1{font-size:44px !important;line-height:.95 !important}h2{font-size:36px !important;line-height:1 !important}.rgrid{grid-template-columns:1fr !important}.rgrid2{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.rform{grid-template-columns:1fr !important;padding:20px !important}.rpad{padding-left:16px !important;padding-right:16px !important}}
+input,button{font:inherit}
+.nav-link:hover::after{transform:scaleX(1)}
+button{cursor:pointer}
+
+[hidden]{display:none !important}
+*,*::before,*::after{box-sizing:border-box}
+img{max-width:100%}
+.chip{border:2px solid #1D1D1B;background:transparent;color:#1D1D1B;padding:8px 16px;border-radius:4px;font:inherit;font-weight:600;min-height:44px;cursor:pointer;transition:background-color .15s ease,color .15s ease}
+.chip--caps{font-weight:700;font-size:15px;text-transform:uppercase;padding:10px 18px}
+.chip:hover,.chip[aria-pressed="true"]{background:#1D1D1B;color:#FFFFFF}
+.chip .count{opacity:.7}
+.size-chip{min-width:44px;height:40px;padding:0 12px;border-radius:4px;font:inherit;font-weight:700;font-size:15px;border:2px solid #CFC9BC;background:#FFFFFF;color:#1D1D1B;cursor:pointer;transition:border-color .15s ease}
+.size-chip:hover{border-color:#1D1D1B}
+.size-chip[aria-pressed="true"]{border-color:#1D1D1B;background:#1D1D1B;color:#FFFFFF}
+.add-btn{min-height:44px;padding:8px 20px;line-height:1.15;border-radius:4px;font:inherit;font-weight:700;font-size:15px;text-transform:uppercase;letter-spacing:.03em;border:0;background:#B7A991;color:#1D1D1B;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease,background-color .15s ease}
+.add-btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(29,29,27,.25);background:#D0C4AC}
+.add-btn.is-disabled{border:2px dashed #A9A49A;background:transparent;color:#6B675E;cursor:default;transform:none;box-shadow:none}
+.qty-btn{width:44px;height:40px;border:0;background:transparent;font:inherit;font-size:22px;font-weight:700;cursor:pointer}
+.cart-remove{width:32px;height:32px;border:1px solid #726F77;border-radius:4px;background:transparent;color:#FFFFFF;font-size:16px;line-height:1;cursor:pointer}
+input,select,textarea{font-size:16px}
+.rform,.rform label,.rform input,.rform select,.rform textarea{min-width:0;max-width:100%}
+select{max-width:100%;text-overflow:ellipsis}
+@media (max-width:480px){.brand{gap:8px !important}.brand img{width:44px !important;height:44px !important}.brand span{font-size:15px !important}.mnav summary{padding:8px 10px}}

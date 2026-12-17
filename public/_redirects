@@ -1,0 +1,8 @@
+# Alte Adressen der ClubDesk-Website auf die neuen Seiten umleiten.
+# Weitere alte Adressen hier ergänzen: alte-adresse  neue-adresse  301
+/beitritt              /mitglied/            301
+/verein/merchandise    /shop/                301
+/verein/vorstand       /verein/#vorstand     301
+/verein/statuten       /verein/#dokumente    301
+/Partnerschaft         /partner/             301
+/partnerschaft         /partner/             301
