@@ -33,7 +33,7 @@ Schrift: Barlow (lokal in `assets/fonts/`).
 
 ## Formulare
 - Netlify Forms: `data-netlify="true"`, verstecktes Feld `form-name`, Honeypot `bot-field`. Neue Felder brauchen ein `name`-Attribut, sonst kommen sie nicht an.
-- Nach dem Absenden landet man auf `/danke/`.
+- Nach dem Absenden landet man auf einer eigenen Bestätigungsseite: Mitgliedschaft → `/danke/mitgliedschaft/`, Bestellung → `/danke/bestellung/` (festgelegt im `action`-Attribut des Formulars). `/danke/` ist die allgemeine Reserve.
 
 ## Nicht erfinden
 Keine Rechtstexte (Impressum, Datenschutz), Preise, Versandkosten, Partnerleistungen oder Personenangaben erfinden – nachfragen.

@@ -8,7 +8,7 @@ Die Website von **MOUNTAINBIKE LUZERN** – schlichtes HTML, CSS und etwas JavaS
 public/                 ← das ist die Website (Netlify veröffentlicht nur diesen Ordner)
   index.html            Startseite
   verein/  news/  events/  shop/  spenden/  partner/  kontakt/  mitglied/
-  danke/                Bestätigung nach dem Absenden eines Formulars
+  danke/                Bestätigungsseiten nach dem Absenden (mitgliedschaft/, bestellung/)
   impressum/  datenschutz/  404.html
   assets/css/style.css  alle gemeinsamen Stile (Farben, Schaltflächen, Navigation, Handy-Ansicht)
   assets/js/main.js     Filter (Events, News), Warenkorb im Shop, Handy-Menü
