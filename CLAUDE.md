@@ -27,6 +27,7 @@ Schrift: Barlow (lokal in `assets/fonts/`).
 
 ## Häufige Aufgaben
 - **News-Beitrag hinzufügen:** in `public/news/index.html` einen neuen `<article data-cat="…">` zuoberst im richtigen Jahrgang (`.news-year`) einfügen; Kategorie ist `Trails & Politik`, `Events` oder `Newsletter`. Die Zahlen in den Filter-Schaltflächen und «Alle … Beiträge» auf der Startseite nachführen; auf der Startseite die zwei neusten Beiträge im News-Teaser anpassen.
+- **Ganzer News-Text (Artikelseite):** eigene Seite `public/news/<kurzer-titel-jahr>/index.html` nach dem Muster von `public/news/pilatus-nordhang-2026/` (`<article class="article">`, Zwischentitel als `<h2>`). Im Newsblog beim Beitrag den Link «Mehr erfahren →» und auf der Startseite «Weiterlesen →» auf diese Seite setzen. Text so übernehmen, wie er geliefert wird.
 - **Event hinzufügen:** in `public/index.html` **und** `public/events/index.html` eine Karte `<article data-cat="Verein|Ausfahrten|Partner-Events">` einfügen. Vergangene Events entfernen.
 - **Shop-Artikel ändern:** Karte `.product` in `public/shop/index.html` (Preis in `data-price` **und** im Text) und die Shop-Vorschau auf der Startseite.
 - **Partner ändern:** Logos stehen auf der Startseite und auf `/partner/` – beide anpassen.
